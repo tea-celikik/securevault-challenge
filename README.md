@@ -232,4 +232,4 @@ This project is purely educational. All vulnerabilities were identified and expl
 
 ## Author
 
-Tea Chelikikj
+* Tea Celikik
